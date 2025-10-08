@@ -1,0 +1,104 @@
+import { motion } from 'framer-motion';
+import { Ghost, Heart, Skull } from 'lucide-react';
+import { ImageWithFallback } from './figma/ImageWithFallback';
+import '../styles/About.css';
+
+export function About() {
+  const stats = [
+    { label: 'YEARS_CODING', value: '3+', icon: Skull },
+    { label: 'PROJECTS_HAUNTED', value: '50+', icon: Ghost },
+    { label: 'CAFFEINE_LEVEL', value: '99%', icon: Heart },
+  ];
+
+  return (
+    <section id="about" className="about-section">
+      {/* Background pattern */}
+      <div className="background-pattern"></div>
+
+      <div className="about-container">
+        <motion.div
+          initial={{ opacity: 0, y: 50 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="about-header"
+        >
+          <h2 className="about-title">
+            <span className="red">&lt;</span>ABOUT<span className="red">/&gt;</span>
+          </h2>
+          <div className="header-underline"></div>
+        </motion.div>
+
+        <div className="about-grid">
+          <motion.div
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            viewport={{ once: true }}
+            className="about-image-wrapper"
+          >
+            <div className="image-glow">
+              <ImageWithFallback
+                src="https://images.unsplash.com/photo-1604098365294-e08f5733a6a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxob3Jyb3IlMjBtb3ZpZSUyMHBvc3RlciUyMHZpbnRhZ2V8ZW58MXx8fHwxNzU5MzA4MjE5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                alt="Spooky developer workspace"
+                className="about-image"
+              />
+              <div className="image-overlay"></div>
+
+              <div className="code-snippet top-left">
+                const fear = 'conquered';
+              </div>
+              <div className="code-snippet bottom-right">
+                while(true) {'{ code(); }'}
+              </div>
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            viewport={{ once: true }}
+            className="about-text"
+          >
+            <div className="identity-box">
+              <h3 className="identity-title">
+                <span className="green">&gt;</span> LOADING_IDENTITY.exe
+              </h3>
+              <p className="identity-desc">
+                I'm a web developer who finds beauty in the dark corners of digital design. 
+                My passion lies in creating immersive experiences that blend the atmospheric 
+                tension of horror with the interactive engagement of gaming.
+              </p>
+              <p className="identity-desc">
+                From crafting eerie user interfaces to developing game mechanics that keep 
+                players on edge, I specialize in bringing nightmares to life through code.
+              </p>
+              <div className="identity-status">
+                <span>&gt;</span>
+                <span>Status: Ready to haunt your next project</span>
+              </div>
+            </div>
+
+            <div className="stats-grid">
+              {stats.map((stat, index) => (
+                <motion.div
+                  key={stat.label}
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.5, delay: 0.6 + index * 0.1 }}
+                  viewport={{ once: true }}
+                  className="stat-card"
+                >
+                  <stat.icon className="stat-icon" />
+                  <div className="stat-value">{stat.value}</div>
+                  <div className="stat-label">{stat.label}</div>
+                </motion.div>
+              ))}
+            </div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}

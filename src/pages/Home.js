@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import Hero from '../components/Hero';
 
+
 function Home() {
   return (
     <motion.div
@@ -10,6 +11,7 @@ function Home() {
       transition={{ duration: 1 }}
     >
       <Hero/>
+
     </motion.div>
   );
 }

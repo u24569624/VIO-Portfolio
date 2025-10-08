@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import Project from '../components/Project';
+import Footer from '../components/Footer';
+import '../styles/Projects.css';
 
 function Projects() {
   return (
@@ -10,6 +12,7 @@ function Projects() {
       transition={{ duration: 1 }}
     >
       <Project/>
+      <Footer/>
     </motion.div>
   );
 }

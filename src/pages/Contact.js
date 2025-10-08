@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import Form from '../components/Form';
 import Socials from '../components/Socials';
 import Term from '../components/Terminal';
+import '../styles/Contact.css';
 
 function Contact() {
   return (

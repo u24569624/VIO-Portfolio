@@ -53,7 +53,6 @@ function Project() {
           <p className="text-gray-300 text-lg font-mono">
             &gt; Select a project to investigate...
           </p>
-          <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-red-500 mx-auto mt-4"></div>
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">

@@ -1,0 +1,167 @@
+/* Skills Section */
+#skills {
+  position: relative;
+  overflow: hidden;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background: linear-gradient(135deg, #111827, #000000, #1e0b3b);
+}
+
+#skills h2 {
+  font-family: monospace;
+  font-size: 2.5rem;
+  color: #fff;
+  text-align: center;
+}
+
+#skills h2 span {
+  color: #06b6d4; /* cyan accent */
+}
+
+#skills p {
+  color: #d1d5db;
+  font-family: monospace;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#skills .skill-category {
+  background: rgba(31, 41, 55, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(107, 114, 128, 0.3);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+#skills .skill-category:hover {
+  border-color: #06b6d4; /* cyan glow on hover */
+}
+
+#skills .skill-category h3 {
+  font-family: monospace;
+  color: #fff;
+  margin-left: 0.5rem;
+}
+
+#skills .skill-header-icon {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#skills .skill-bar-container {
+  width: 100%;
+  height: 0.75rem;
+  background: rgba(55, 65, 81, 0.5);
+  border-radius: 0.375rem;
+  border: 1px solid rgba(107, 114, 128, 0.3);
+  overflow: hidden;
+  position: relative;
+}
+
+#skills .skill-bar {
+  height: 100%;
+  border-radius: 0.375rem;
+  position: relative;
+}
+
+#skills .skill-bar-glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,0.2), transparent);
+  animation: pulse 2s infinite;
+}
+
+#skills .skill-bar-segments {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+
+#skills .skill-bar-segments div {
+  flex: 1;
+  border-right: 1px solid rgba(107, 114, 128, 0.5);
+}
+
+#skills .skill-bar-segments div:last-child {
+  border-right: none;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Special Abilities */
+#skills .abilities {
+  background: rgba(31, 41, 55, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(107, 114, 128, 0.3);
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+#skills .abilities h3 {
+  font-family: monospace;
+  color: #fff;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+#skills .ability-card {
+  text-align: center;
+}
+
+#skills .ability-card h4 {
+  font-family: monospace;
+  color: #fff;
+  margin-top: 0.5rem;
+}
+
+#skills .ability-card p {
+  font-family: monospace;
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+/* Footer (motion) */
+#skills .footer {
+  margin-top: 4rem;
+  padding: 2rem 1.5rem;
+  text-align: center;
+  border-top: 1px solid rgba(255, 0, 0, 0.2);
+  font-family: monospace;
+  color: #4ade80;
+  background: linear-gradient(135deg, #000000, #3b0764, #111827);
+  text-shadow: 0 0 6px #4ade8055, 0 0 10px #f8717155;
+  position: relative;
+  z-index: 2;
+}
+
+#skills .footer-main {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+#skills .footer-sub {
+  font-size: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+#skills .footer-cursor {
+  display: inline-block;
+  animation: blink 1s infinite;
+  margin-left: 2px;
+  color: #f87171;
+}
+
+
+
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0; }
+}

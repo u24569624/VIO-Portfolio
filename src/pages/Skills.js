@@ -3,6 +3,8 @@ import { motion } from 'motion/react';
 import {Zap, Brain } from 'lucide-react';
 import Skill from '../components/Skill';
 import Abilities from '../components/Abilities';
+import Footer from '../components/Footer';
+import '../styles/Skills.css';
 
 function Skills() {
   return (
@@ -36,6 +38,7 @@ function Skills() {
         </motion.div>
         <Abilities/>
         </div>
+        <Footer/>
     </section>
   );
 }
